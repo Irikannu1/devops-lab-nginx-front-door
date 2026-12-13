@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Your Ubuntu environment (WSL or OrbStack machine) with sudo |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=2c3e2693" width="300" alt="Requests balanced across two servers, one going down"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=ff95a31b" width="300" alt="Requests balanced across two servers, one going down"></p>
 
 Marketing launches Clippy on Monday, and real traffic is coming. Today users must type a port number, and if the one server dies, the links die. You build the front door with **Nginx**, and a promise only counts if you can show it holds.
 
